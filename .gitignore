@@ -65,6 +65,7 @@ MEMO.md
 # Local docs, kept out of the public repo: live in the main checkout, worktrees link to them.
 # /docs has no trailing slash: in a worktree it's a symlink, a file to git
 /CLAUDE.md
+/.vscode
 /PROJECT.md
 /todo.md
 /docs

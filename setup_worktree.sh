@@ -29,10 +29,10 @@ link "$STORAGE/gugak-transcription" storage
 link "$STORAGE/gugak-transcription/experiments" experiments
 # The separation repo's manifests; that repo owns and commits them, read-only here
 link "$SEPARATION_REPO/manifests/parquet" manifests/separation
-# Local docs (CLAUDE.md, PROJECT.md, todo.md, docs/) and externals/ (lab code cloned from private repos,
+# Local docs (CLAUDE.md, PROJECT.md, todo.md, docs/), .vscode/ settings and externals/ (lab code cloned from private repos,
 # e.g. Custom_PESTO): untracked, kept in the main checkout; every worktree links to its copy
 if [ "$PWD" != "$MAIN_CHECKOUT" ]; then
-  for path in CLAUDE.md PROJECT.md todo.md docs externals; do link "$MAIN_CHECKOUT/$path" "$path"; done
+  for path in CLAUDE.md PROJECT.md todo.md docs externals .vscode; do link "$MAIN_CHECKOUT/$path" "$path"; done
 fi
 
 # 2. Python env (.venv), exactly as uv.lock says
